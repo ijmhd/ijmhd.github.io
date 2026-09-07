@@ -3,7 +3,7 @@ layout: archive
 title: "Codes"
 permalink: /codes/
 author_profile: true
-description: "Research software and teaching codes developed and used by the PSEM Group, including GAMERA, GAMERA-YinYang, GAMERA-OP, and MATLAB learning resources."
+description: "Research software and teaching codes developed and used by the PSEM Group, including GAMERA, GAMERA-YinYang, GAMERA-OP, and GAMERA MATLAB."
 excerpt: "Research software, numerical solvers, and teaching codes from the PSEM Group."
 redirect_from:
   - /gamera-op/
@@ -77,21 +77,22 @@ redirect_from:
     </div>
   </article>
 
-  <article id="matlab-teaching" class="code-card code-card--teaching">
+  <article id="gamera-matlab" class="code-card code-card--teaching">
     <header class="code-card__header">
       <p class="code-card__eyebrow">Teaching code</p>
-      <span class="code-status code-status--planned">Planned release</span>
+      <span class="code-status code-status--published">Open source</span>
     </header>
-    <h2>MATLAB Teaching Codes</h2>
-    <p class="code-card__subtitle">Small models for learning by experimenting</p>
-    <p>Compact, readable examples for teaching numerical modeling, data analysis, MHD, and plasma dynamics. Future downloads will connect directly to course notes and guided exercises.</p>
-    <ul class="code-tags" aria-label="MATLAB teaching code topics">
+    <h2>GAMERA MATLAB</h2>
+    <p class="code-card__subtitle">A readable MATLAB implementation of the GAMERA MHD solver</p>
+    <p>An open implementation for teaching, learning, and numerical experiments. Its compact MATLAB routines make the core MHD algorithms and grid geometry easier to inspect, modify, and test.</p>
+    <ul class="code-tags" aria-label="GAMERA MATLAB topics">
       <li>MATLAB</li>
-      <li>Course exercises</li>
-      <li>Interactive learning</li>
+      <li>MHD solver</li>
+      <li>Teaching &amp; learning</li>
     </ul>
     <div class="code-card__links">
-      <a href="/teaching/">Explore the courses</a>
+      <a href="https://github.com/tiegcm/gamera_matlab">View on GitHub</a>
+      <a href="https://doi.org/10.3847/1538-4365/ab3a4c">Reference paper</a>
     </div>
   </article>
 </div>
