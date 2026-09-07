@@ -64,7 +64,7 @@ redirect_from:
       <p class="code-card__eyebrow">Research code</p>
       <span class="code-status">Core framework</span>
     </header>
-    <h2>GAMERA</h2>
+    <h2>LFM/GAMERA</h2>
     <p class="code-card__subtitle">MHD on non-orthogonal curvilinear grids</p>
     <p>The original high-order finite-volume framework for three-dimensional magnetohydrodynamics on distorted grids, built for accurate large-scale space and astrophysical plasma simulations.</p>
     <ul class="code-tags" aria-label="GAMERA topics">
