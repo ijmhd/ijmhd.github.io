@@ -29,6 +29,28 @@ redirect_from:
   </div>
 </section>
 
+<section class="home-movie" aria-labelledby="home-movie-title">
+  <header class="home-movie__header">
+    <div>
+      <p class="home-section__kicker">Simulation showcase</p>
+      <h2 id="home-movie-title">Jupiter’s magnetosphere in motion</h2>
+    </div>
+    <p>Follow the evolving magnetic field as a rapidly rotating Jovian magnetodisc stretches into a vast, dynamic magnetotail.</p>
+  </header>
+  <figure class="home-movie__figure">
+    <div class="home-movie__frame">
+      <video autoplay muted loop playsinline controls preload="metadata" poster="/images/home/jupiter-disc-focus-poster.jpg" aria-label="Numerical simulation of Jupiter’s global magnetosphere and magnetotail">
+        <source src="/assets/videos/jupiter-disc-focus.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="/assets/videos/jupiter-disc-focus.mp4">Download the Jupiter simulation movie</a>.
+      </video>
+    </div>
+    <figcaption>
+      <span>Global MHD simulation</span>
+      <span>Magnetic field lines and the rotating plasma disc</span>
+    </figcaption>
+  </figure>
+</section>
+
 <section class="home-now" aria-labelledby="home-now-title">
   <h2 id="home-now-title">Right now</h2>
   <div class="home-now__items">

@@ -1058,6 +1058,80 @@ img.research-topic-card__figure--dark {
   letter-spacing: 0.025em;
 }
 
+.home-movie {
+  overflow: hidden;
+  margin: clamp(2.5rem, 5vw, 4.5rem) 0;
+  padding: clamp(1.4rem, 3vw, 2.25rem);
+  border-radius: 0.75rem;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(176, 40, 101, 0.2), transparent 34%),
+    #080a12;
+  color: #fff;
+  box-shadow: 0 1rem 2.4rem rgba(8, 23, 37, 0.14);
+}
+
+.home-movie__header {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(18rem, 1.05fr);
+  align-items: end;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-bottom: 1.25rem;
+}
+
+.home-movie .home-section__kicker {
+  color: #9ed9e8;
+}
+
+.home-movie h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.home-movie__header > p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.home-movie__figure {
+  margin: 0;
+}
+
+.home-movie__frame {
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 0.55rem;
+  background: #03040a;
+}
+
+.home-movie video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.home-movie figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0.1rem 0;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.68rem;
+  letter-spacing: 0.025em;
+}
+
+.home-movie figcaption span:first-child {
+  color: rgba(255, 255, 255, 0.78);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
 .home-now {
   display: grid;
   overflow: hidden;
@@ -1938,6 +2012,10 @@ img.research-topic-card__figure--dark {
     grid-template-columns: 1fr;
   }
 
+  .home-movie__header {
+    grid-template-columns: 1fr;
+  }
+
   .home-now {
     grid-template-columns: 1fr;
   }
@@ -2038,6 +2116,18 @@ img.research-topic-card__figure--dark {
 
   .home-hero h1 {
     font-size: 2.2rem;
+  }
+
+  .home-movie {
+    margin-right: -0.35rem;
+    margin-left: -0.35rem;
+    padding: 1.1rem;
+    border-radius: 0.65rem;
+  }
+
+  .home-movie figcaption {
+    display: grid;
+    gap: 0.25rem;
   }
 
   .home-hero__topics {
