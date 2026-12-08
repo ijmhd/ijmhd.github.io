@@ -1,0 +1,27 @@
+---
+layout: compress
+---
+
+{% include base_path %}
+
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 | default: 'en' }}" class="no-js">
+  <head>
+    {% include head.html %}
+  </head>
+
+  <body class="short-course-shell">
+    <main class="short-course-page">
+      <article aria-labelledby="course-title">
+        <header class="short-course-page__header">
+          <a class="short-course-page__back" href="{{ base_path }}/teaching/"><span aria-hidden="true">←</span> Back to Teaching</a>
+          <p class="short-course__label">{{ page.type | escape }}</p>
+          <h1 id="course-title">{{ page.title | escape }}</h1>
+        </header>
+        <div class="page__content">
+          {{ content }}
+        </div>
+      </article>
+    </main>
+  </body>
+</html>

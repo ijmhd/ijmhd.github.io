@@ -339,10 +339,35 @@ img.research-topic-card__figure--dark {
 }
 
 /* Machine learning short course */
-.short-course {
+.short-course-shell {
+  padding-bottom: 0;
+}
+
+.short-course-page {
   --course-ink: #172d38;
   --course-line: #d6e3e7;
   --course-accent: #176276;
+  max-width: 58rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem) 3rem;
+}
+
+.short-course-page__back {
+  display: inline-block;
+  margin-bottom: 1.35rem;
+  color: var(--course-accent);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.short-course-page__header .short-course__label {
+  margin: 0 0 0.4rem;
+}
+
+.short-course-page__header h1 {
+  margin: 0 0 0.7rem;
+  color: var(--course-ink);
+  font-size: clamp(1.75rem, 4vw, 3rem);
 }
 
 .short-course__intro {
