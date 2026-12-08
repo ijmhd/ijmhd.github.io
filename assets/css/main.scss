@@ -338,6 +338,164 @@ img.research-topic-card__figure--dark {
   pointer-events: none;
 }
 
+/* Machine learning short course */
+.short-course {
+  --course-ink: #172d38;
+  --course-line: #d6e3e7;
+  --course-accent: #176276;
+}
+
+.short-course__intro {
+  max-width: 48rem;
+  color: var(--course-ink);
+  font-size: 1.12em;
+}
+
+.short-course__hours {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.4rem 0;
+  padding: 1rem 1.2rem;
+  border-radius: 0.55rem;
+  background: #edf5f6;
+}
+
+.short-course__hours dt,
+.short-course__label {
+  color: var(--course-accent);
+  font-weight: 700;
+  font-size: 0.73rem;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.short-course__hours dd {
+  margin: 0.25rem 0 0;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.short-course__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  margin: 1rem 0 1.4rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.short-course__nav a,
+.short-course__day-link a {
+  color: var(--course-accent);
+}
+
+.short-course [id] {
+  scroll-margin-top: 1rem;
+}
+
+.short-course__day,
+.short-course__resources {
+  margin: 1rem 0;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid var(--course-line);
+  border-radius: 0.55rem;
+  background: #fff;
+}
+
+.short-course__day header p,
+.short-course__day h3,
+.short-course__resources h3,
+.short-course__sessions h4,
+.short-course__file-groups h4 {
+  margin: 0;
+}
+
+.short-course__day h3,
+.short-course__resources h3 {
+  color: var(--course-ink);
+}
+
+.short-course__sessions,
+.short-course__file-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.short-course__sessions > section {
+  padding: 0.95rem;
+  border-radius: 0.4rem;
+  background: #f5f8f9;
+}
+
+.short-course__sessions ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.short-course__sessions li {
+  margin: 0.75rem 0 0;
+}
+
+.short-course__sessions li p,
+.short-course__note {
+  margin: 0.2rem 0 0;
+  color: #485e68;
+  font-size: 0.88rem;
+}
+
+.short-course__time {
+  display: block;
+  margin-bottom: 0.12rem;
+  color: var(--course-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.short-course__day-link {
+  margin: 0.8rem 0 0;
+  font-size: 0.85rem;
+}
+
+.short-course__resources-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.short-course__resources-head .btn {
+  margin: 0;
+}
+
+.short-course__resources details {
+  margin-top: 0.7rem;
+}
+
+.short-course__resources summary {
+  color: var(--course-accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.short-course__file-groups ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.15rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 540px) {
+  .short-course__hours {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+}
+
 .action-row {
   display: flex;
   flex-wrap: wrap;

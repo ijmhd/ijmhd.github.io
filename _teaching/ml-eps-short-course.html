@@ -1,0 +1,115 @@
+---
+title: "Machine Learning for Earth and Planetary Sciences"
+collection: teaching
+type: "Intensive short course"
+venue: "Department of Earth and Planetary Sciences, HKU"
+date: 2026-12-08
+period: "4 days / 16 hours"
+permalink: /teaching/ml-eps-short-course/
+description: "Four days of lectures and Python labs on classification, regression, clustering, and deep learning for Earth and planetary science."
+excerpt: "Four days of lectures and Python labs on Earth and planetary datasets."
+course_link_label: "Short course page"
+schedule_url: /teaching/ml-eps-short-course/#schedule
+resources_url: /teaching/ml-eps-short-course/#materials
+image: /images/teaching/ml-eps-short-course.jpg
+image_alt: "False-color Landsat 7 composite from the course land-cover practical"
+---
+
+{% assign course = site.data.ml_eps_short_course %}
+{% assign download_root = "/files/teaching/ml-eps-short-course/" %}
+
+<div class="short-course">
+  <p class="short-course__intro">Use Python to classify Landsat imagery, model atmospheric CO₂, find patterns in an earthquake catalog, and explore how lunar craters are detected. Each day pairs two lecture blocks with two hands-on blocks.</p>
+  <p><strong>Instructor:</strong> Dr. Binzheng Zhang, The University of Hong Kong (<a href="mailto:binzh@hku.hk">binzh[at]hku.hk</a>).</p>
+
+  <dl class="short-course__hours">
+    <div><dt>Duration</dt><dd>4 days · 16 hours</dd></div>
+    <div><dt>Morning lectures</dt><dd>10:00–12:00</dd></div>
+    <div><dt>Afternoon practicals</dt><dd>14:00–16:00</dd></div>
+  </dl>
+
+  <nav class="short-course__nav" aria-label="Course sections">
+    <a href="#prepare">Before Day 1</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#materials">Downloads</a>
+  </nav>
+
+  <section id="prepare" aria-labelledby="prepare-title">
+    <h2 id="prepare-title">Before Day 1</h2>
+    <p>Basic Python is enough. The course is designed for students, researchers, and practitioners in Earth, planetary, and environmental sciences. Bring a laptop and use Google Colab or a local Jupyter environment.</p>
+    <ol>
+      <li>Download and extract the <a href="{{ download_root }}starter-pack.zip" download>course starter pack (ZIP)</a>.</li>
+      <li>Open <code>00-setup.ipynb</code> and run the import checks. For local installation, follow the README and use <a href="{{ download_root }}requirements.txt" download>requirements.txt</a>.</li>
+      <li>When downloading a daily lab pack, keep its folder structure intact. In Colab, upload the ZIP and follow the setup notebook to extract it before opening a lab.</li>
+    </ol>
+    <p>By the end, you will be able to choose a baseline model, build a validation split that respects time or geography, and explain what the results do and do not tell you about the physical system.</p>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <h2 id="schedule-title">Four-day schedule</h2>
+    <p class="short-course__note">All times are local. Each day has two morning lecture blocks and two afternoon practical blocks.</p>
+    <nav class="short-course__nav short-course__nav--days" aria-label="Jump to a day">
+      {% for day in course.days %}
+        <a href="#day-{{ forloop.index }}">Day {{ forloop.index }}</a>
+      {% endfor %}
+    </nav>
+
+    {% for day in course.days %}
+      <article class="short-course__day" id="day-{{ forloop.index }}" aria-labelledby="day-{{ forloop.index }}-title">
+        <header>
+          <p class="short-course__label">Day {{ forloop.index }}</p>
+          <h3 id="day-{{ forloop.index }}-title">{{ day.title }}</h3>
+        </header>
+        <div class="short-course__sessions">
+          {% for block in day.blocks %}
+            <section>
+              <h4>{{ block.name }}</h4>
+              <ul>
+                {% for session in block.sessions %}
+                  <li>
+                    <span class="short-course__time">{{ session.time }}</span>
+                    <strong>{{ session.title }}</strong>
+                    <p>{{ session.detail }}</p>
+                  </li>
+                {% endfor %}
+              </ul>
+            </section>
+          {% endfor %}
+        </div>
+        <p class="short-course__day-link"><a href="#materials-day-{{ forloop.index }}">Day {{ forloop.index }} materials ↓</a></p>
+      </article>
+    {% endfor %}
+  </section>
+
+  <section id="materials" aria-labelledby="materials-title">
+    <h2 id="materials-title">Lecture notes, notebooks, and datasets</h2>
+    <p>Download the lab ZIP for each day. Each ZIP contains the notebooks and their companion data in the expected folder structure. Individual files are also available below.</p>
+    <div class="short-course__downloads">
+      {% for day in course.days %}
+        {% assign day_number = forloop.index %}
+        <article class="short-course__resources" id="materials-day-{{ day_number }}" aria-labelledby="materials-day-{{ day_number }}-title">
+          <div class="short-course__resources-head">
+            <h3 id="materials-day-{{ day_number }}-title">Day {{ day_number }} · {{ day.short_title }}</h3>
+            <a class="btn btn--primary" href="{{ download_root }}day-{{ day_number }}-lab-pack.zip" download>Download lab pack (ZIP)</a>
+          </div>
+          <details>
+            <summary>Individual lecture and lab files</summary>
+            <div class="short-course__file-groups">
+              {% for group in day.resources %}
+                <section>
+                  <h4>{{ group.name }}</h4>
+                  <ul>
+                    {% for file in group.files %}
+                      <li><a href="{{ download_root }}day-{{ day_number }}/{{ file.path }}" download>{{ file.label }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </section>
+              {% endfor %}
+            </div>
+          </details>
+        </article>
+      {% endfor %}
+    </div>
+    <p class="short-course__note">Data sources and credits are listed in the <a href="{{ download_root }}data-credits.txt" download>dataset credits</a> and the daily lab READMEs.</p>
+  </section>
+</div>

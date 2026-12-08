@@ -9,7 +9,7 @@ excerpt: "Teaching in Earth and planetary sciences, scientific computing, machin
 
 {% include base_path %}
 
-<p>These pages provide public overviews of courses I have taught or coordinated at HKU. Each course card links to a detailed overview and is ready to accommodate public syllabi, schedules, and teaching materials as they become available.</p>
+<p>Explore undergraduate courses and short courses in Earth and planetary sciences. Open a course for its overview, schedule, and available teaching materials.</p>
 
 {% assign courses = site.teaching | sort: "date" | reverse %}
 <div class="teaching-grid">
@@ -31,8 +31,10 @@ excerpt: "Teaching in Earth and planetary sciences, scientific computing, machin
       <p class="teaching-card__description">{{ post.description }}</p>
 
       <div class="teaching-card__links" aria-label="Resources for {{ post.title }}">
-        <a class="btn btn--primary" href="{{ post.url }}">Course overview</a>
-        {% if post.syllabus_url %}
+        <a class="btn btn--primary" href="{{ post.url }}">{{ post.course_link_label | default: "Course overview" }}</a>
+        {% if post.resources_url %}
+          <a class="btn" href="{{ post.resources_url }}">Materials</a>
+        {% elsif post.syllabus_url %}
           <a class="btn" href="{{ post.syllabus_url }}">Syllabus</a>
         {% else %}
           <span class="btn teaching-card__pending" aria-label="Syllabus forthcoming">Syllabus · forthcoming</span>

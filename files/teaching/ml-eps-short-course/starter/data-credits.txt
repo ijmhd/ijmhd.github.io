@@ -1,0 +1,25 @@
+Course worksheets and slides: Binzheng Zhang, The University of Hong Kong.
+Day 1: Spiral data are a synthetic teaching dataset. Mineral chemistry:
+Vineeth Venugopal, Comprehensive database of Minerals (CC0).
+https://www.kaggle.com/datasets/vinven7/comprehensive-database-of-minerals
+Landsat-7 imagery courtesy of the U.S. Geological Survey.
+https://www.usgs.gov/centers/eros/data-citation
+
+Day 2: Monthly atmospheric CO2, NOAA Global Monitoring Laboratory, Mauna Loa
+Observatory. The XLSX is the historical teaching extract supplied in the course.
+https://doi.org/10.15138/yaf1-bk21
+Hourly demand: PJM Interconnection data distributed by Rob Mulla as
+Hourly Energy Consumption (CC0).
+https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption
+
+Day 3: Synthetic clustering examples and Orocopio Mountains bedding-plane
+pole measurements come from the course materials. Earthquakes come from
+the historical USGS ANSS Comprehensive Earthquake Catalog (2011–2016,
+magnitude 5 and above in the archived class query).
+https://earthquake.usgs.gov/data/comcat/
+
+Day 4: Handwritten digits are provided by scikit-learn's load_digits.
+https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html
+Lunar sample: a crop of LROC NAC image M104362199L from the course collection.
+Image credit: NASA / GSFC / Arizona State University.
+https://data.lroc.im-ldi.com/lroc/view_rdr/NAC_PHO_E010N0230

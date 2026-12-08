@@ -1,0 +1,134 @@
+days:
+  - title: Foundations and supervised classification
+    short_title: Classification
+    blocks:
+      - name: Morning lectures
+        sessions:
+          - time: 10:00–10:50
+            title: Introduction to machine learning in Earth and planetary sciences
+            detail: Translate scientific questions into ML tasks and recognize overfitting, rare events, and spatial or temporal dependence.
+          - time: 11:00–12:00
+            title: Classification algorithms and model evaluation
+            detail: Compare decision trees, k-nearest neighbors, SVMs, and random forests. Use confusion matrices, precision, recall, and F1, and tune a scikit-learn pipeline.
+      - name: Afternoon practicals
+        sessions:
+          - time: 14:00–15:10
+            title: Spiral boundaries and mineral crystal classification
+            detail: Compare linear and nonlinear boundaries, add polar-coordinate features, and tune an SVM pipeline on mineral chemistry data.
+          - time: 15:10–16:00
+            title: Landsat land-cover mapping
+            detail: Build a false-color composite and classify farmland, water, urban areas, and forest using multispectral bands.
+    resources:
+      - name: Lecture notes
+        files:
+          - {path: slides/introduction.pptx, label: Introduction to ML in Earth and planetary sciences (PPTX)}
+          - {path: slides/classification.pdf, label: Introduction to classification (PDF)}
+          - {path: slides/classification-algorithms.pdf, label: Classification algorithms (PDF)}
+          - {path: slides/pipelines.pdf, label: 'Pipelines, hyperparameters and scaling (PDF)'}
+      - name: Notebooks
+        files:
+          - {path: spiral-classification.ipynb, label: Spiral classifier}
+          - {path: mineral-classification.ipynb, label: Mineral crystal classification}
+          - {path: landsat-classification.ipynb, label: Landsat land-cover mapping}
+      - name: Datasets
+        files:
+          - {path: result.csv, label: Spiral data (CSV)}
+          - {path: Minerals_Database.csv, label: Mineral chemistry (CSV)}
+          - {path: landsat-bands.zip, label: Landsat 7 bands (ZIP)}
+  - title: Regression and time-series forecasting
+    short_title: Regression
+    blocks:
+      - name: Morning lectures
+        sessions:
+          - time: 10:00–11:00
+            title: Regression models and errors
+            detail: Fit linear and polynomial models, compare RMSE and MAE in physical units, and use regularization to control overfitting.
+          - time: 11:00–12:00
+            title: Tree ensembles and forecast validation
+            detail: Compare random forests and XGBoost, and use chronological splits to evaluate extrapolation and avoid look-ahead bias.
+      - name: Afternoon practicals
+        sessions:
+          - time: 14:00–14:45
+            title: Mauna Loa CO₂ trends
+            detail: Fit linear, polynomial, and tree-based regressors to monthly CO₂ concentrations and compare their extrapolation.
+          - time: 14:45–16:00
+            title: XGBoost forecasting and a data leakage challenge
+            detail: Use hourly energy demand to build calendar and lag features. Compare random versus chronological validation and evaluate a forecast on held-out dates.
+    resources:
+      - name: Lecture notes
+        files:
+          - {path: slides/regression.pdf, label: Introduction to regression (PDF)}
+          - {path: slides/time-series.pdf, label: Time-series prediction (PDF)}
+      - name: Notebooks
+        files:
+          - {path: co2-regression.ipynb, label: CO₂ trend modeling}
+          - {path: xgboost-forecasting.ipynb, label: XGBoost and chronological validation}
+      - name: Datasets
+        files:
+          - {path: Monthly_CO2_Concentrations.xlsx, label: Monthly Mauna Loa CO₂ (XLSX)}
+          - {path: electricity/PJME_hourly.csv, label: PJME hourly demand (CSV)}
+  - title: Clustering and pattern discovery
+    short_title: Clustering
+    blocks:
+      - name: Morning lectures
+        sessions:
+          - time: 10:00–11:00
+            title: K-means and cluster validation
+            detail: Use the elbow method and silhouette score to explore how the number of clusters and feature scaling affect results.
+          - time: 11:00–12:00
+            title: Hierarchical, density-based, and probabilistic clustering
+            detail: Compare hierarchical clustering, DBSCAN, and Gaussian mixture models on data with irregular geometry, noise, or overlapping groups.
+      - name: Afternoon practicals
+        sessions:
+          - time: 14:00–15:05
+            title: Clustering sandbox and structural geology
+            detail: Match algorithms to synthetic patterns, then cluster bedding-plane poles from the Orocopio Mountains and examine them on an equal-area projection.
+          - time: 15:05–16:00
+            title: Global earthquake belts
+            detail: Compare K-means and DBSCAN on a historical five-year USGS catalog and relate the patterns to plate boundaries and deep seismicity.
+    resources:
+      - name: Lecture notes
+        files:
+          - {path: slides/clustering.pdf, label: Introduction to clustering (PDF)}
+          - {path: slides/clustering-algorithms.pdf, label: More clustering algorithms (PDF)}
+      - name: Notebooks
+        files:
+          - {path: clustering-sandbox.ipynb, label: Algorithm selection sandbox}
+          - {path: structural-geology.ipynb, label: Structural geology fold analysis}
+          - {path: earthquake-clustering.ipynb, label: Earthquake clustering}
+      - name: Datasets
+        files:
+          - {path: clustering-data.zip, label: Synthetic clustering examples (ZIP)}
+          - {path: Orocopio_Poles_Data.csv, label: Orocopio bedding-plane poles (CSV)}
+          - {path: EQ_last5Years.csv, label: Historical USGS earthquake catalog (CSV)}
+  - title: Neural networks and planetary imagery
+    short_title: Deep learning
+    blocks:
+      - name: Morning lectures
+        sessions:
+          - time: 10:00–11:00
+            title: Neural networks and training
+            detail: Work from perceptrons to multilayer networks and see how activations, loss, learning rate, batch size, and epochs affect a fit.
+          - time: 11:00–12:00
+            title: Architectures for scientific data
+            detail: Compare CNNs for images, RNNs and LSTMs for sequences, and physics-informed neural networks for problems with physical constraints.
+      - name: Afternoon practicals
+        sessions:
+          - time: 14:00–14:45
+            title: Classifying images with a decision tree and a CNN
+            detail: Train both models on the same image split and compare their errors. A multilayer perceptron is an optional extension.
+          - time: 14:45–16:00
+            title: Lunar crater detection and research design
+            detail: Walk through a YOLO workflow from orbital imagery to annotation and evaluation, then design a baseline and validation plan for your own research question.
+    resources:
+      - name: Lecture notes
+        files:
+          - {path: slides/neural-networks.pdf, label: Neural networks and deep learning (PDF)}
+          - {path: slides/deep-learning-architectures.pdf, label: 'CNNs, RNNs and PINNs (PDF)'}
+      - name: Notebooks and handout
+        files:
+          - {path: digits-tree-vs-cnn.ipynb, label: Decision tree vs. CNN}
+          - {path: lunar-crater-walkthrough.ipynb, label: Lunar crater detection and research design}
+      - name: Dataset
+        files:
+          - {path: lunar-sample.jpg, label: LROC lunar image sample (JPEG)}
