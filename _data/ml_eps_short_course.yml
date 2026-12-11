@@ -27,11 +27,13 @@ days:
           - {path: slides/pipelines.pdf, label: 'Pipelines, hyperparameters and scaling (PDF)'}
       - name: Notebooks
         files:
+          - {path: intro-to-classification-1.ipynb, label: Intro to Classification 1}
           - {path: spiral-classification.ipynb, label: Spiral classifier}
           - {path: mineral-classification.ipynb, label: Mineral crystal classification}
           - {path: landsat-classification.ipynb, label: Landsat land-cover mapping}
       - name: Datasets
         files:
+          - {path: music.csv, label: Music preferences for Intro to Classification 1 (CSV)}
           - {path: result.csv, label: Spiral data (CSV)}
           - {path: Minerals_Database.csv, label: Mineral chemistry (CSV)}
           - {path: landsat-bands.zip, label: Landsat 7 bands (ZIP)}
