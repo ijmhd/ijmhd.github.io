@@ -33,7 +33,7 @@ days:
           - {path: intro-to-classification-1.ipynb, label: Intro to Classification 1}
           - {path: spiral-classification.ipynb, label: Spiral classifier}
           - {path: mineral-classification.ipynb, label: Mineral crystal classification}
-          - {path: landsat-classification.ipynb, label: Landsat land-cover mapping (original example)}
+          - {path: landsat-classification.ipynb, label: Classification for Land usage (original Landsat 7 notebook)}
       - name: In-class practice
         files:
           - {path: in-class-practice-classification.ipynb, label: In-class practice - classification}
