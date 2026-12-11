@@ -19,6 +19,9 @@ days:
             title: Landsat land-cover mapping
             detail: Build a false-color composite and classify farmland, water, urban areas, and forest using multispectral bands.
     resources:
+      - name: Environment setup
+        files:
+          - {path: anaconda-installation-guide-zh.pdf, label: Anaconda 下载与安装指南（学生版，PDF）}
       - name: Lecture notes
         files:
           - {path: slides/introduction.pptx, label: Introduction to ML in Earth and planetary sciences (PPTX)}
@@ -31,6 +34,9 @@ days:
           - {path: spiral-classification.ipynb, label: Spiral classifier}
           - {path: mineral-classification.ipynb, label: Mineral crystal classification}
           - {path: landsat-classification.ipynb, label: Landsat land-cover mapping}
+      - name: In-class practice
+        files:
+          - {path: in-class-practice-classification.ipynb, label: In-class practice - classification}
       - name: Datasets
         files:
           - {path: music.csv, label: Music preferences for Intro to Classification 1 (CSV)}
