@@ -2,7 +2,8 @@ Course worksheets and slides: Binzheng Zhang, The University of Hong Kong.
 Day 1: Spiral data are a synthetic teaching dataset. Mineral chemistry:
 Vineeth Venugopal, Comprehensive database of Minerals (CC0).
 https://www.kaggle.com/datasets/vinven7/comprehensive-database-of-minerals
-Landsat-7 imagery courtesy of the U.S. Geological Survey.
+Hong Kong Landsat 9 imagery courtesy of the U.S. Geological Survey,
+accessed via Microsoft Planetary Computer. Scene LC09_L2SP_122044_20250106_20250107_02_T1.
 https://www.usgs.gov/centers/eros/data-citation
 
 Day 2: Monthly atmospheric CO2, NOAA Global Monitoring Laboratory, Mauna Loa

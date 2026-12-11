@@ -16,8 +16,8 @@ days:
             title: Spiral boundaries and mineral crystal classification
             detail: Compare linear and nonlinear boundaries, add polar-coordinate features, and tune an SVM pipeline on mineral chemistry data.
           - time: 15:10–16:00
-            title: Landsat land-cover mapping
-            detail: Build a false-color composite and classify farmland, water, urban areas, and forest using multispectral bands.
+            title: Hong Kong land-cover mapping with Landsat 9
+            detail: Make true- and false-color composites of Hong Kong Island and its surroundings, then classify water, vegetation, and built-up areas using separate training and validation patches.
     resources:
       - name: Environment setup
         files:
@@ -33,7 +33,7 @@ days:
           - {path: intro-to-classification-1.ipynb, label: Intro to Classification 1}
           - {path: spiral-classification.ipynb, label: Spiral classifier}
           - {path: mineral-classification.ipynb, label: Mineral crystal classification}
-          - {path: landsat-classification.ipynb, label: Landsat land-cover mapping}
+          - {path: landsat-classification.ipynb, label: Hong Kong land-cover mapping with Landsat 9}
       - name: In-class practice
         files:
           - {path: in-class-practice-classification.ipynb, label: In-class practice - classification}
@@ -42,7 +42,7 @@ days:
           - {path: music.csv, label: Music preferences for Intro to Classification 1 (CSV)}
           - {path: result.csv, label: Spiral data (CSV)}
           - {path: Minerals_Database.csv, label: Mineral chemistry (CSV)}
-          - {path: landsat-bands.zip, label: Landsat 7 bands (ZIP)}
+          - {path: Hong_Kong_Data.zip, label: 'Hong Kong Landsat 9 imagery and pixel quality (ZIP)'}
   - title: Regression and time-series forecasting
     short_title: Regression
     blocks:
